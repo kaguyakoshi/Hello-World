@@ -1,0 +1,7 @@
+# Build outputs
+*.exe
+*.pdb
+
+# Windows metadata
+Thumbs.db
+desktop.ini
